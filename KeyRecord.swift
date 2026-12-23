@@ -39,7 +39,7 @@ struct KeyRecord: Identifiable, Codable, Hashable {
         String(fingerprint.suffix(8))
     }
 
-    /// "nphil <nphil@example.com> · 12345678"
+    /// "Nphil <nphil@example.com> · 12345678"
     var label: String {
         let (name, email) = primaryUser
         let head = name.isEmpty ? email : (email.isEmpty ? name : "\(name) <\(email)>")
